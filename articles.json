@@ -1,5 +1,10 @@
 [
   {
+    "title": "A new superconductor works near zero degrees Celsius",
+    "url": "https://www.sciencenews.org/article/superconductor-zero-degrees-celsius",
+    "date": "2026-12-16"
+  },
+  {
     "title": "Physics isn’t immune to populist ideas",
     "url": "https://www.sciencenews.org/article/physics-populist-ideas-social-media",
     "date": "2026-12-15"
@@ -43,10 +48,5 @@
     "title": "A quantum computing feat brings the ‘megaquops’ era a step closer",
     "url": "https://www.sciencenews.org/article/quantum-computer-megaquops-error-correction",
     "date": "2026-10-20"
-  },
-  {
-    "title": "Scientists may have seen dark matter. If they did, what exactly is it?",
-    "url": "https://www.sciencenews.org/article/dark-matter-supersymmetry-higgsino",
-    "date": "2026-10-05"
   }
 ]
